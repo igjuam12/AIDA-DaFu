@@ -1,3 +1,13 @@
+---
+title: AIDA-DaFu
+emoji: 📊
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # AIDA
 
 AIDA (Asistente Inteligente de Interpretación y Síntesis de Resultados) ayuda a leer los resultados de **DaFu**, la aplicación web del laboratorio ReAVi (UTN FRM) para el análisis de datos imprecisos con lógica difusa. Lee la descripción de asociaciones que exporta la aplicación 03 de DaFu y produce:

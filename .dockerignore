@@ -1,0 +1,21 @@
+# Control de versiones y secretos (NUNCA incluir .env en la imagen)
+.git/
+.gitignore
+.env
+.env.*
+
+# Archivos locales generados
+app03_AIDA/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.pytest_cache/
+*_AIDA_*.md
+
+# Pruebas, herramientas de desarrollo y ejemplos pesados no necesarios en el contenedor
+tests/
+tools/
+ejemplos/
+03_AsociacionesDifusas/EJEMPLOS/
+*.md
